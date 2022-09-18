@@ -1,6 +1,6 @@
 Welcome to the Open-Crossword wiki!
 
-*Open-source is an crossword puzzle platform, focused on design and ease of use.*
+*OpenCrossword is an crossword puzzle platform, focused on design and ease of use.*
 
 ## Features
 - Play crosswords on your computer, tablet, or phone
