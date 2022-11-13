@@ -1,16 +1,15 @@
-Welcome to the Open-Crossword wiki!
+# [OpenCrossword](https://alexis-martel.github.io/Open-Crossword/)
 
-*OpenCrossword is an crossword puzzle platform, focused on design and ease of use.*
+## An open-source crossword platform for every cruciverbalist.
 
-## Features
+### Features
+
 - Play crosswords on your computer, tablet, or phone
 - Browse a list of crosswords authored by the creators of OpenCrossword
+- Make your own crosswords with a simple, intuitive interface
+- Share your puzzles with anyone with a simple link
 
-## Roadmap
-- Better mobile support
-- Play local JSON puzzle files
-- Puzzle builder
-- Serverless share system
+### Feedback
 
-## Feedback
-- Please report any issues or feature requests on our [GitHub issue tracker](https://github.com/alexis-martel/Open-Crossword/issues). We'd love to hear from you!
+- Please report any issues or feature requests on
+  our [GitHub issue tracker](https://github.com/alexis-martel/Open-Crossword/issues). We'd love to hear from you!
