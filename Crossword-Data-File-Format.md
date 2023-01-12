@@ -160,7 +160,7 @@ Here is a typical `block` square:
 
 In addition to `"cell"` and `"block"`, there is also `"invisible"`, which makes the square invisible (it is ideal for
 non-rectangular puzzles that would otherwise contain too many `block`s) and `"circled"`, which displays a circle inside
-the square (Coming Soon!).
+the square.
 
 ## Info
 
