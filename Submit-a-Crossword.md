@@ -7,7 +7,7 @@ Compile your puzzle using the [OpenCrossword Suite](https://alexis-martel.github
 ## Pull Request
 Submit a pull request containing your puzzle's JSON file in `data/puzzles/submissions`.
 ## Email
-Send an email to [`book.store.romeo@gmail.com`](mailto:book.store.romeo@gmail.com) with your crossword file attached.
+Send an email to [`info@graphe.me`](mailto: info@graphe.me) with your crossword file attached.
 
 # Legal Details
 By submitting your puzzle, you are agreeing to the publishing of your crossword on any website affiliated with OpenCrossword. Your puzzle will be copyrighted to you, and licensed under the [GPLv3 license](https://www.gnu.org/licenses/gpl-3.0.en.html).
