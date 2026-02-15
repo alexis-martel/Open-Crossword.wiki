@@ -5,7 +5,7 @@ Compile your puzzle using the [OpenCrossword Suite](https://alexis-martel.github
 
 # Submitting your puzzle
 ## Pull Request
-Submit a pull request containing your puzzle's JSON file in `data/puzzles/submissions`.
+Submit a pull request containing your puzzle's JSON file in `src/data/puzzles/submissions`.
 ## Email
 Send an email to [`info@graphe.me`](mailto: info@graphe.me) with your crossword file attached.
 
